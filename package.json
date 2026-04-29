@@ -1,0 +1,11 @@
+{
+    "name": "道御僵尸 3D",
+    "version": "1.0.0",
+    "description": "道教题材 3D 塔防小游戏",
+    "main": "js/main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "HePeng",
+    "license": "MIT"
+}
